@@ -1,0 +1,117 @@
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to right, #fdfbfb, #ebedee);
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+
+.container {
+   
+    margin: 30px auto;
+    padding: 20px;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+
+header h1 {
+    text-align: center;
+    color: #4a90e2;
+    margin-bottom: 10px;
+}
+header h2 {
+    text-align: center;
+    font-weight: normal;
+    color: #777;
+    margin-top: 0;
+}
+
+/* Список */
+ul {
+    list-style: none;
+    padding: 0;
+}
+ul li {
+    background: #eaf4ff;
+    margin: 6px 0;
+    padding: 8px 12px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+ul li:hover {
+    background: #cfe5ff;
+}
+
+/* Ссылки */
+.links a {
+    display: inline-block;
+    margin: 8px 5px;
+    padding: 10px 15px;
+    background: #4a90e2;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+.links a:hover {
+    background: #357abd;
+}
+
+
+.image-section {
+    text-align: center;
+    margin: 20px 0;
+}
+.image-section img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+.image-section button {
+    display: block;
+    margin: 15px auto;
+    padding: 10px 20px;
+    background: #ff6b6b;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+.image-section button:hover {
+    background: #e55050;
+}
+
+/* Таблица */
+.table-section {
+    margin-top: 20px;
+}
+.table-section h3 {
+    margin-bottom: 10px;
+    color: #444;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    border-radius: 8px;
+    overflow: hidden;
+}
+table th, table td {
+    padding: 12px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+table th {
+    background: #4a90e2;
+    color: white;
+}
+table tr:nth-child(even) {
+    background: #f2f8ff;
+}
